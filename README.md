@@ -1,6 +1,6 @@
 <div align="center">
 
-# Isorwen
+# Canor
 
 ### Developer · Writer · Lifetime Learner
 
@@ -10,9 +10,9 @@
 
 ![Blog](https://img.shields.io/badge/Blog-alarik--blog.vercel.app-2563EB?style=flat-square)
 
-![Gitee](https://img.shields.io/badge/Gitee-Isorwen-C71D36?style=flat-square)
+![Gitee](https://img.shields.io/badge/Gitee-Canor-C71D36?style=flat-square)
 
-![GitHub](https://img.shields.io/badge/GitHub-isorwen-181717?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-canor-181717?style=flat-square)
 
 ![Location](https://img.shields.io/badge/Shanghai-China-0EA5E9?style=flat-square)
 
@@ -22,12 +22,12 @@
 
 ## 关于我
 
-你好，我是 **Isorwen**，来自上海的开发者与写作者。
+你好，我是 **Canor**，来自上海的开发者与写作者。
 
-我维护着个人博客与知识平台 [Isorwen Blog](https://github.com/isorwen/alarik-blog)，持续沉淀前端工程、AI 应用与开发者工具的实践。我习惯把「能做出来」和「能讲明白」放在同等重要的位置——代码是作品，文字也是。
+我维护着个人博客与知识平台 [alarik-blog](https://github.com/canor/alarik-blog)，持续沉淀前端工程、AI 应用与开发者工具的实践。我习惯把「能做出来」和「能讲明白」放在同等重要的位置——代码是作品，文字也是。
 
 - **个人博客**：[alarik-blog.vercel.app](https://alarik-blog.vercel.app/)（Vercel 部署）
-- **码云主页**：[gitee.com/isorwen](https://gitee.com/isorwen)
+- **码云主页**：[gitee.com/Canor](https://gitee.com/Canor)
 - **所在城市**：上海
 
 ## 关注方向
@@ -53,9 +53,9 @@
 
 | 项目                                                           | 说明                                                  | 平台             |
 | :----------------------------------------------------------- | :-------------------------------------------------- | :------------- |
-| [alarik-blog](https://github.com/isorwen/alarik-blog)     | Isorwen Blog · 个人博客与知识平台（TypeScript / MIT，Vercel 部署） | GitHub · Gitee |
-| [alarik-assets](https://github.com/isorwen/alarik-assets) | 博客与站点的静态资源库                                         | GitHub · Gitee |
-| [imgbed](https://gitee.com/isorwen/imgbed)                | 轻量图片托管与外链服务                                         | Gitee          |
+| [alarik-blog](https://github.com/canor/alarik-blog)     | 个人博客与知识平台（TypeScript / MIT，Vercel 部署）          | GitHub · Gitee |
+| [alarik-assets](https://github.com/canor/alarik-assets) | 博客与站点的静态资源库                                         | GitHub · Gitee |
+| [imgbed](https://gitee.com/Canor/imgbed)                | 轻量图片托管与外链服务                                         | Gitee          |
 
 
 
@@ -65,6 +65,6 @@
 
 **Keep building, keep writing.**
 
-[Blog](https://alarik-blog.vercel.app/) · [Gitee](https://gitee.com/isorwen) · [GitHub](https://github.com/isorwen)
+[Blog](https://alarik-blog.vercel.app/) · [Gitee](https://gitee.com/Canor) · [GitHub](https://github.com/canor)
 
 </div>
